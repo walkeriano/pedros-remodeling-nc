@@ -1,9 +1,8 @@
-import React, { useState } from "react";
+
 import { Link } from "react-router-dom";
 import financingBanner from "../../assets/img/financing-banner.jpg";
 import freeBanner from "../../assets/img/free-banner.jpg";
 import "./AdsBanner.css";
-
 import phone from "../../assets/icons/blue-phone.svg";
 import wpp from "../../assets/icons/blue-whatsapp.svg";
 import arrow from "../../assets/icons/arrow.svg";

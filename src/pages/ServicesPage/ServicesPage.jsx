@@ -18,6 +18,7 @@ import ContactForm from "../../components/ContactForm/ContactForm";
 import Certificates from "../../components/Certificates/Certificates";
 import Footer from "../../components/Footer/Footer";
 import Loading from "../../components/Loading/Loading";
+import FinancingAd from "../../components/FinancingAd/FinancingAd";
 
 export default function ServicesPage() {
   let container = useRef(null);
@@ -73,6 +74,7 @@ export default function ServicesPage() {
   return (
     <main className="body-app-container">
       <section className="header-menu-container">
+        <FinancingAd/>
         <section className="header-container">
           <div className="header-title-container">
             <div className="info-home-title">

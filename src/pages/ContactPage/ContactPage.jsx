@@ -12,6 +12,7 @@ import bannerContactMobile from "../../assets/img/main-contact-bg-mobile.jpg";
 import Footer from "../../components/Footer/Footer";
 import user from "../../assets/icons/user-regular.svg";
 import envelope from "../../assets/icons/envelope-regular.svg";
+import FinancingAd from "../../components/FinancingAd/FinancingAd";
 
 export default function ContactPage() {
   const myDivRef = useRef(null);
@@ -24,6 +25,7 @@ export default function ContactPage() {
   return (
     <main className="body-app-container">
       <section className="header-menu-container">
+        <FinancingAd/>
         <section className="header-container">
           <div className="header-title-container">
             <div className="info-home-title">

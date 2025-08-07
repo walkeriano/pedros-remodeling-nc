@@ -1,5 +1,4 @@
 import "./HomePage.css";
-import { Link } from "react-router-dom";
 import houseBg from "../../assets/img/main-house-bg.jpg";
 import houseBgMobile from "../../assets/img/main-house-bg-mobile.jpg";
 import arrowRight from "../../assets/icons/arrow.svg";
@@ -15,11 +14,13 @@ import Recomendations from "../../components/Recomendations/Recomendations";
 import Certificates from "../../components/Certificates/Certificates";
 import ContactForm from "../../components/ContactForm/ContactForm";
 import Footer from "../../components/Footer/Footer";
+import FinancingAd from "../../components/FinancingAd/FinancingAd";
 
 export default function HomePage() {
   return (
     <main className="body-app-container">
       <section className="header-menu-container">
+        <FinancingAd/>
         <div className="header-title-container">
           <div className="info-home-title">
             <h1>pedro's remodeling & home improvements</h1>
